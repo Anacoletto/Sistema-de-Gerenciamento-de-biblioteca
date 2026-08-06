@@ -1,4 +1,3 @@
-Markdown
 # 📚 Sistema de Gerenciamento de Biblioteca
 
 Projeto desenvolvido em **Linguagem C** com foco na prática de lógica de programação, estruturas de dados e manipulação de arquivos.
@@ -35,26 +34,19 @@ Consolidar conceitos fundamentais da programação estruturada, organização de
 
 ## 🚀 Como Executar o Projeto
 
-1. **Clone o repositório:**
-   ```bash
-   git clone [https://github.com/seu-usuario/nome-do-repositorio.git](https://github.com/seu-usuario/nome-do-repositorio.git)
-   cd nome-do-repositorio
-Compile o código:
+1. Clone o repositório:
+git clone https://github.com/seu-usuario/nome-do-repositorio.git
+cd nome-do-repositorio
 
-Bash
+2. Compile o código:
 gcc main.c -o biblioteca
-Execute a aplicação:
 
-Windows:
+3. Execute a aplicação:
+- Windows: biblioteca.exe
+- Linux/Mac: ./biblioteca
 
-DOS
-biblioteca.exe
-Linux/Mac:
+---
 
-Bash
-./biblioteca
-📌 Status do Projeto
+## 📌 Status do Projeto
+
 ✅ Concluído
-
-
-Prontinho! Assim que você salvar (*Commit changes*), a página do seu projeto no GitHub v
