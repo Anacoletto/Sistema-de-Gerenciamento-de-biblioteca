@@ -1,6 +1,7 @@
+Markdown
 # 📚 Sistema de Gerenciamento de Biblioteca
 
-Projeto desenvolvido em **Linguagem C** com foco na prática de lógica de programação, estruturas de dados e manipulação de arquivos para gerenciamento e persistência de dados.
+Projeto desenvolvido em **Linguagem C** com foco na prática de lógica de programação, estruturas de dados e manipulação de arquivos.
 
 ---
 
@@ -38,3 +39,22 @@ Consolidar conceitos fundamentais da programação estruturada, organização de
    ```bash
    git clone [https://github.com/seu-usuario/nome-do-repositorio.git](https://github.com/seu-usuario/nome-do-repositorio.git)
    cd nome-do-repositorio
+Compile o código:
+
+Bash
+gcc main.c -o biblioteca
+Execute a aplicação:
+
+Windows:
+
+DOS
+biblioteca.exe
+Linux/Mac:
+
+Bash
+./biblioteca
+📌 Status do Projeto
+✅ Concluído
+
+
+Prontinho! Assim que você salvar (*Commit changes*), a página do seu projeto no GitHub v
