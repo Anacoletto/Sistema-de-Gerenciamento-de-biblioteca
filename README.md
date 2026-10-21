@@ -1,4 +1,4 @@
-# 📚 Sistema de Gerenciamento de Biblioteca
+# 📚 library-management-system
 
 Projeto desenvolvido em **Linguagem C** com foco na prática de lógica de programação, estruturas de dados e manipulação de arquivos.
 
